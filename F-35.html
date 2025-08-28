@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>F-35 Lightning II</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="F-35.css" />
+  <script src="F-35light.js" defer></script>
+  <style>
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: #000;
+      position: relative;
+      z-index: 999;
+    }
+
+    .logo-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      background: transparent;
+    }
+
+    .logo-title img {
+      height: 60px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 5px #00ffff);
+    }
+
+    .logo-title h1 {
+      font-size: 2.5rem;
+      color: #00ffff;
+      margin: 0;
+    }
+
+    .top-right-button {
+      position: relative;
+      z-index: 10000;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.85);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .modal-content {
+      background-color: #111;
+      padding: 30px;
+      border: 1px solid #00ffff;
+      border-radius: 12px;
+      width: 300px;
+      box-shadow: 0 0 25px #00ffff;
+      z-index: 10000;
+    }
+
+    .modal-content h2 {
+      margin-top: 0;
+      color: #00ffff;
+      text-align: center;
+    }
+
+    .modal-content input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    iframe {
+      border-radius: 10px;
+      max-width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-title">
+      <img src="https://e7.pngegg.com/pngimages/320/292/png-clipart-airplane-lockheed-martin-f-35-lightning-ii-general-dynamics-f-16-fighting-falcon-fighter-aircraft-airplane-transport-vehicle.png" alt="F-35 Logo" />
+      <h1>F-35 Lightning II</h1>
+    </div>
+    <div class="top-right-button">
+      <button onclick="toggleLoginModal()">Login / Register</button>
+    </div>
+  </header>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <h2>Login</h2>
+      <form onsubmit="return login(event)">
+        <input type="text" id="username" placeholder="Username" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <button type="submit">Login</button>
+        <button type="button" onclick="toggleLoginModal()">Close</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Sections -->
+  <section class="card">
+    <h2>Take Off</h2>
+    <div class="media">
+      <video autoplay muted loop><source src="F-35%20Experience.mp4" type="video/mp4" /></video>
+      <img src="7Up-up-away.jpg" alt="Take Off" />
+    </div>
+    <p>The F-35 can take off both vertically like a helicopter and traditionally like other jets.</p>
+  </section>
+
+  <section class="card">
+    <h2>Landing</h2>
+    <div class="media">
+      <video autoplay muted loop><source src="F-35B%20-%20Taking%20STOVL%20to%20a%20New%20Level.mp4" type="video/mp4" /></video>
+      <img src="https://th.bing.com/th/id/R.d0082495594fbf0005b033d26216b871?rik=aVmKzwKAN4cNtw&pid=ImgRaw&r=0" alt="Landing" />
+    </div>
+    <p>The F-35 features vertical landing capabilities using a 90-degree rotating engine.</p>
+  </section>
+
+  <section class="card">
+    <h2>Engine and Gears</h2>
+    <div class="media">
+      <video autoplay muted loop><source src="F135%20Engine-%20Fast%20Facts.mp4" type="video/mp4" /></video>
+      <img src="arrows-indicate-location-of-wa.png" alt="Engine" />
+    </div>
+    <p>The F135 engine is powerful and versatile, enabling fast takeoffs. The aircraft also has 3 gears for landing and takeoff.</p>
+  </section>
+
+  <section class="card">
+    <h2>Missiles & Machine Gun</h2>
+    <div class="media">
+      <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/xaXQX08lpn4?start=10&autoplay=1&mute=1&loop=1&playlist=xaXQX08lpn4"
+        title="YouTube video" frameborder="0"
+        allow="autoplay; encrypted-media" allowfullscreen>
+      </iframe>
+      <img src="https://s.yimg.com/ny/api/res/1.2/Tx.1nV29gHw5e62DdEiDbw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTQ4MQ--/https://media.zenfs.com/en-GB/homerun/business_insider_uk_non_finance_744/721e7ec0981538a318ac391ca5cfd763" alt="Weapons" />
+    </div>
+    <p>Equipped with a 25mm internal 4-barrel Gatling gun and 6 stealth-compatible missiles.</p>
+  </section>
+
+  <section class="card">
+    <h2>More Information</h2>
+    <div class="media">
+      <video autoplay muted loop><source src="ALIS-%20Keeping%20the%20F-35%20Mission%20Ready.mp4" type="video/mp4" /></video>
+    </div>
+    <button onclick="askFighter()">Click to Choose the Best Fighter</button>
+  </section>
+
+  <footer>
+    <p>Explore more:</p>
+    <a href="https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II" target="_blank">Wikipedia</a>
+    <a href="https://www.f35.com/" target="_blank">Official F-35</a>
+    <a href="https://www.facebook.com/thef35" target="_blank">Facebook</a>
+    <a href="https://twitter.com/thef35" target="_blank">Twitter</a>
+    <a href="https://www.youtube.com/playlist?list=PLDF92451CB0870E9E" target="_blank">YouTube</a>
+  </footer>
+</body>
+</html>

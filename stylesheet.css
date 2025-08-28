@@ -1,0 +1,90 @@
+/* === أكواد أساسية وتنسيقات عامة للصفحة === */
+body {
+  color: #40514E;
+  margin: 0;
+  text-align: center;
+  font-family: 'Merriweather', serif;
+  font-size: 1em;
+  background-color: #fdfdfd;
+  transition: background-color 0.4s, color 0.4s; /* حركة ناعمة عند تغيير الوضع */
+}
+
+h1 { margin-top: 0; font-family: 'Sacramento', cursive; font-size: 5.652rem; margin: 50px auto 0 auto; color: #66BFBF; text-align: center; padding-bottom: 70px; }
+h2 { font-family: 'Montserrat', sans-serif; font-weight: normal; color: #66BFBF; font-size: 2.5rem; line-height: 2; padding-bottom: 10px; }
+h3 { font-family: 'Montserrat', sans-serif; color: #11999E; margin-top: 20px; margin-bottom: 10px; }
+p { line-height: 2; font-size: 110%; }
+hr { border: dotted #cdd1d1 6px; border-bottom: none; width: 8%; margin: 100px auto; }
+a { text-decoration: none; }
+a:hover { color: #EAF6F6; }
+
+.top-container, .middle-container, .bottom-container, .profile, .skills, .contact-me { padding-left: 15px; padding-right: 15px; transition: background-color 0.4s; }
+.top-container { background-color: #E4F9F5; position: relative; padding-top: 100px; }
+.middle-container { margin: 100px 0; }
+.bottom-container { background-color: #66BFBF; margin-top: 150px; padding: 50px 0 20px; }
+.pro { text-decoration: underline; }
+.me { max-width: 800px; width: 90%; margin: auto; }
+.bottom-cloud { position: absolute; left: 15%; bottom: 300px; }
+.top-cloud { position: absolute; top: 40px; right: 15%; }
+.copy { color: #EAF6F6; font-size: 0.75rem; padding: 20px 0; }
+.warzone { border-radius: 50%; height: auto; max-width: 400px; width: 80%; margin: 20px; }
+.arduino { border-radius: 25%; margin-top: 50px; max-width: 120px; }
+.footer-link { color: #11999E; padding: 0 20px; font-weight: bold; }
+.skills { max-width: 1000px; width: 90%; margin: 0 auto 200px auto; text-align: left; }
+.address { font-family: 'Montserrat', sans-serif; font-size: 3rem; }
+.arduino { width: 25%; float: left; margin-right: 30px; }
+.prduino { margin-bottom: 100px; }
+.pgif { margin-top: 10px; }
+.gif { width: 25%; float: right; margin-left: 30px; margin-top: 50px; margin-bottom: 50px; border-radius: 20px; }
+.prduino-1, .pgif-1 { margin-top: 70px; }
+.CONTACT { max-width: 600px; width: 90%; margin: 40px auto 60px; }
+
+/* === حاوية الأزرار لتنظيم المسافات والتوزيع === */
+.button-group { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 20px 45px; margin-top: 30px; padding: 30px 0; }
+.project-group { justify-content: flex-start; }
+
+/* === التصميم الجديد للأزرار ثلاثية الأبعاد المائلة (Skewed 3D) === */
+.btn-skew { position: relative; padding: 12px 28px; color: #333; background: #fff; border: none; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 16px; cursor: pointer; transform: rotate(-25deg) skew(25deg); box-shadow: -8px 8px 15px rgba(0, 0, 0, 0.15); transition: all 0.3s ease-out; }
+.btn-skew::before, .btn-skew::after { content: ''; position: absolute; background: #e2e2e2; transition: all 0.3s ease-out; }
+.btn-skew::before { top: 8px; left: -16px; height: 100%; width: 16px; transform: rotate(0deg) skewY(-45deg); }
+.btn-skew::after { bottom: -16px; left: -8px; height: 16px; width: 100%; transform: rotate(0deg) skewX(-45deg); }
+.btn-skew:hover { transform: rotate(-25deg) skew(25deg) translate(10px, -10px); box-shadow: -25px 25px 30px rgba(0, 0, 0, 0.2); color: #fff; }
+
+/* --- تخصيص ألوان كل زر عند الـ Hover --- */
+.btn-warcraft:hover { background: #3498db; } .btn-warcraft:hover::before, .btn-warcraft:hover::after { background: #2980b9; }
+
+/* F-35 Button (Dark Metallic) */
+.btn-f35:hover { background: #5D6D7E; } 
+.btn-f35:hover::before, .btn-f35:hover::after { background: #34495E; }
+
+.btn-vision:hover { background: #9b59b6; } .btn-vision:hover::before, .btn-vision:hover::after { background: #8e44ad; }
+.btn-raptor:hover { background: #95a5a6; } .btn-raptor:hover::before, .btn-raptor:hover::after { background: #7f8c8d; }
+.btn-warzone:hover { background: #16a085; } .btn-warzone:hover::before, .btn-warzone:hover::after { background: #1abc9c; }
+.btn-email:hover { background: #e67e22; } .btn-email:hover::before, .btn-email:hover::after { background: #d35400; }
+.btn-facebook:hover { background: #1877F2; } .btn-facebook:hover::before, .btn-facebook:hover::after { background: #166FE5; }
+.btn-linkedin:hover { background: #0A66C2; } .btn-linkedin:hover::before, .btn-linkedin:hover::after { background: #004182; }
+
+
+/* === START: Dark Mode Toggle Switch Styles === */
+.theme-switch-wrapper { position: absolute; top: 20px; right: 20px; display: flex; align-items: center; }
+.theme-switch { display: inline-block; height: 34px; position: relative; width: 60px; }
+.theme-switch input { display:none; }
+.slider { background-color: #ccc; bottom: 0; cursor: pointer; left: 0; position: absolute; right: 0; top: 0; transition: .4s; box-shadow: inset 0px 2px 5px rgba(0,0,0,0.3); }
+.slider:before { background-color: #fff; bottom: 4px; content: ""; height: 26px; left: 4px; position: absolute; transition: .4s; width: 26px; }
+input:checked + .slider { background-color: #66BFBF; }
+input:checked + .slider:before { transform: translateX(26px); }
+.slider.round { border-radius: 34px; }
+.slider.round:before { border-radius: 50%; }
+/* === END: Dark Mode Toggle Switch Styles === */
+
+
+/* === START: Dark Mode Theme Styles === */
+body.dark-mode { background-color: #1a1a1a; color: #dcdcdc; }
+body.dark-mode .top-container { background-color: #2c3e50; }
+body.dark-mode .bottom-container { background-color: #2c3e50; }
+body.dark-mode h1, body.dark-mode h2 { color: #3498db; }
+body.dark-mode h3 { color: #95a5a6; }
+body.dark-mode hr { border-color: #444; }
+body.dark-mode .btn-skew { background: #333; color: #ccc; box-shadow: -8px 8px 15px rgba(0, 0, 0, 0.4); }
+body.dark-mode .btn-skew::before, body.dark-mode .btn-skew::after { background: #222; }
+body.dark-mode .footer-link { color: #3498db; }
+/* === END: Dark Mode Theme Styles === */

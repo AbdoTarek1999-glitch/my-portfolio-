@@ -1,0 +1,66 @@
+
+.hello{text-align: center;}
+.left{border: 3px; flex-wrap: wrap; display: flex; float: 25% right;  background-color: gray; padding: 20px; margin: 10px; width: 17%; height: 1500px;border: 10px solid #DAA520; border-radius: 8px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); position: relative;}
+.center{border: 3px; background-color: rgb(169, 169, 169); float: right; padding: 50px; margin: 15px; width: 67%;border: 10px solid #DAA520; border-radius: 8px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);}
+.control{flex-wrap: wrap; background-color: black; display: inline; font-family: cursive}
+.Raptor{width: 250px; height: 250px; border: 10px solid #87CEFA; border-radius: 8px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); margin: 40px;}
+input{width: 100px; hight: 60px}
+.room{box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(169, 169, 169); border-radius: 8px;}
+.M1Amrbs{width: 250px; height: 250px; border: 10px solid #87CEFA; border-radius: 8px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); margin: 40px;}
+.AH-64{width: 250px; height: 250px; border: 10px solid #87CEFA; border-radius: 8px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); margin: 40px;}
+.Transport{width: 250px; height: 250px; border: 10px solid #87CEFA; border-radius: 8px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); margin: 40px;}
+.my-hamada{text-align: center; padding: 2px; font-size: 30px; background-color: rgb(169, 169, 169); height: 10%;}
+body{background-image: url(joystick.jpg); background-repeat: repeat; position: relative; background-attachment: fixed;}
+.bg-2{background-color: #87CEFA; width: 100%;border: 10px solid #DAA520; border-radius: 8px; box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);}
+.hr{width: 20%; border:15px dotted brown; border-style: dotted none none; background-color: none; text-align: center; margin-top: 40%; margin-bottom: 15%;}
+button{background-color: rgb(31, 31, 20); border: 2px solid #87CEFA; color: white;padding: 15px; text-align: center; text-decoration: none; display: inline-block; font-size: 16px; margin: 10px;}
+.h1{text-align: center; color: black; border: 10px solid white;}
+.a{border-radius: 50px;}
+h3:hover{background-color: rgb(153, 153, 102);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(153, 153, 102); border-radius: 8px;}
+li:hover{background-color: rgb(153, 153, 102);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(153, 153, 102); border-radius: 8px;}
+h5:hover{background-color: rgb(153, 153, 102);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(153, 153, 102); border-radius: 8px;}
+.moha:hover{background-color: rgb(153, 153, 102);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(153, 153, 102); border-radius: 8px;}
+.Raptor:hover{background-color: rgb(153, 153, 102);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(153, 153, 102); border-radius: 8px;}
+.AH-64:hover{background-color: rgb(153, 153, 102);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(153, 153, 102); border-radius: 8px;}
+.M1Amrbs:hover{background-color: rgb(153, 153, 102);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(153, 153, 102); border-radius: 8px;}
+.Transport:hover{background-color: rgb(153, 153, 102);
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); border: 10px solid rgb(153, 153, 102); border-radius: 8px;}
+button {
+    background-color: black;
+    border: 2px solid #87CEFA;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 10px;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: gold;
+    color: black;
+    transform: scale(1.05);
+}
+.modal {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+}
+
+.modal-content {
+  text-align: center;
+}
